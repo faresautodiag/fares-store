@@ -1,0 +1,106 @@
+{
+    "name":  "FARES STORE",
+    "schemaVersion":  1,
+    "catalogRevision":  "2026-12-24-2302",
+    "phone":  {
+                  "versionName":  "4.2",
+                  "versionCode":  32,
+                  "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-faresautodiag-connect-phone-32.apk",
+                  "sha256":  "96e374473a5112e35193a1ee974fd3ae1ea392df448044574d0344cc54208214",
+                  "sizeBytes":  55148254,
+                  "notes":  "GEELY CONNECT 4.2 : magasin d\u0027applications, fonds d\u0027écran, notifications FARES et heures de prière."
+              },
+    "apps":  [
+                 {
+                     "id":  "apk-installer",
+                     "name":  "Installateur APK",
+                     "packageName":  "com.flymeauto.apkinstaller",
+                     "versionName":  "1.0",
+                     "versionCode":  1,
+                     "description":  "Installe un fichier APK depuis une clé USB.",
+                     "apkUrl":  "https://faresautodiag.github.io/fares-store/apks/apk-installer-1.apk",
+                     "sha256":  "3eab45fc5b7f95d00433e1d6e33c60dd911f1376a143c890b642865836f3e51a",
+                     "sizeBytes":  21643,
+                     "minAndroid":  28,
+                     "category":  "Outils",
+                     "featured":  false
+                 },
+                 {
+                     "id":  "fares-store",
+                     "name":  "FARES STORE",
+                     "packageName":  "com.faresautodiag.store",
+                     "versionName":  "1.0.0",
+                     "versionCode":  100,
+                     "description":  "Mise à jour de FARES STORE.",
+                     "apkUrl":  "https://faresautodiag.github.io/fares-store/apks/fares-store-100.apk",
+                     "sha256":  "7b1e0ccbd9e4aca1248f27874ae6f5a0229616755f4848d13b5eb2328d3608f8",
+                     "sizeBytes":  789436,
+                     "minAndroid":  23,
+                     "category":  "Auto",
+                     "featured":  true
+                 },
+                 {
+                     "id":  "quran",
+                     "name":  "Quran",
+                     "packageName":  "com.quran.labs.androidquran",
+                     "versionName":  "3.6.1",
+                     "versionCode":  3610,
+                     "description":  "",
+                     "apkUrl":  "https://faresautodiag.github.io/fares-store/apks/quran-3610.apk",
+                     "sha256":  "bd12cfff2b0dbd2713c373b304f279e93e17b5ff951bda3abe09cf5b57342935",
+                     "sizeBytes":  7676700,
+                     "minAndroid":  23,
+                     "category":  "Outils",
+                     "featured":  false,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/quran.png?v=3610"
+                 },
+                 {
+                     "id":  "com-faresautodiag-connect",
+                     "name":  "GEELY CONNECT (voiture)",
+                     "packageName":  "com.faresautodiag.connect",
+                     "description":  "Application de l\u0027écran de la voiture : magasin, fichiers, fond d\u0027écran.",
+                     "category":  "Auto",
+                     "featured":  true,
+                     "minAndroid":  28,
+                     "versionName":  "4.2",
+                     "versionCode":  31,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-faresautodiag-connect-31.apk",
+                     "sha256":  "572237fc1e0ecaf5f630cbba27fba3ec1b43cb260579a1e0222fe5106f235b7e",
+                     "sizeBytes":  55218208,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-faresautodiag-connect.png?v=31"
+                 },
+                 {
+                     "id":  "com-dmkcv-sunray",
+                     "name":  "Sunray Toolkit",
+                     "packageName":  "com.dmkcv.sunray",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "1.4.7",
+                     "versionCode":  127,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-dmkcv-sunray-127.apk",
+                     "sha256":  "848e496d357526a801cddf8370e63923cd5c1facdc7e1fe9091490774f8ceaee",
+                     "sizeBytes":  8397511,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-dmkcv-sunray.png?v=127"
+                 }
+             ],
+    "wallpapers":  [
+
+                   ],
+    "news":  [
+
+             ],
+    "contact":  {
+                    "whatsapp":  "213558164433",
+                    "name":  "FARES AUTO DIAG"
+                },
+    "parts":  {
+                  "status":  "soon",
+                  "partner":  {
+                                  "fr":  "En partenariat avec Geely Algérie",
+                                  "ar":  "بالشراكة مع Geely الجزائر"
+                              }
+              }
+}
