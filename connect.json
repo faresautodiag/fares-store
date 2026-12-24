@@ -1,7 +1,7 @@
 {
     "name":  "FARES STORE",
     "schemaVersion":  1,
-    "catalogRevision":  "2026-12-25-0033",
+    "catalogRevision":  "2026-12-25-0045",
     "phone":  {
                   "versionName":  "4.2",
                   "versionCode":  32,
@@ -90,6 +90,34 @@
 
                    ],
     "news":  [
+                 {
+                     "id":  "n261225004510",
+                     "title":  {
+                                   "fr":  "Kadiii testt",
+                                   "ar":  "Kadiii testt"
+                               },
+                     "text":  {
+                                  "fr":  "",
+                                  "ar":  ""
+                              },
+                     "btn":  {
+                                 "fr":  "WhatsApp",
+                                 "ar":  "واتساب"
+                             },
+                     "action":  "wa",
+                     "from":  "2026-12-25",
+                     "to":  "2026-12-28",
+                     "target":  {
+                                    "wil":  [
+
+                                            ],
+                                    "years":  [
+
+                                              ]
+                                },
+                     "car":  true,
+                     "notify":  true
+                 },
                  {
                      "id":  "n261225003302",
                      "title":  {
