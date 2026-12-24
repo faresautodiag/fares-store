@@ -1,13 +1,13 @@
 {
     "name":  "FARES STORE",
     "schemaVersion":  1,
-    "catalogRevision":  "2026-12-25-0045",
+    "catalogRevision":  "2026-12-25-0058",
     "phone":  {
-                  "versionName":  "4.2",
-                  "versionCode":  32,
-                  "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-faresautodiag-connect-phone-32.apk",
-                  "sha256":  "96e374473a5112e35193a1ee974fd3ae1ea392df448044574d0344cc54208214",
-                  "sizeBytes":  55148254,
+                  "versionName":  "4.3",
+                  "versionCode":  33,
+                  "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-faresautodiag-connect-phone-33.apk",
+                  "sha256":  "b9bce080da615c67e603ac9e46c67a6a9c22ba750ebd37c708b8ce5a69cbdb93",
+                  "sizeBytes":  56786266,
                   "notes":  "GEELY CONNECT 4.2 : magasin d\u0027applications, fonds d\u0027écran, notifications FARES et heures de prière."
               },
     "apps":  [
