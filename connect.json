@@ -1,7 +1,7 @@
 {
     "name":  "FARES STORE",
     "schemaVersion":  1,
-    "catalogRevision":  "2026-12-24-2302",
+    "catalogRevision":  "2026-12-25-0033",
     "phone":  {
                   "versionName":  "4.2",
                   "versionCode":  32,
@@ -90,7 +90,34 @@
 
                    ],
     "news":  [
+                 {
+                     "id":  "n261225003302",
+                     "title":  {
+                                   "fr":  "عيدكم مبارك",
+                                   "ar":  "عيدكم مبارك"
+                               },
+                     "text":  {
+                                  "fr":  "صح عيدكم",
+                                  "ar":  "صح عيدكم"
+                              },
+                     "btn":  {
+                                 "fr":  "WhatsApp",
+                                 "ar":  "واتساب"
+                             },
+                     "action":  "wa",
+                     "from":  "2026-12-25",
+                     "to":  "2026-12-28",
+                     "target":  {
+                                    "wil":  [
 
+                                            ],
+                                    "years":  [
+
+                                              ]
+                                },
+                     "car":  true,
+                     "notify":  true
+                 }
              ],
     "contact":  {
                     "whatsapp":  "213558164433",
