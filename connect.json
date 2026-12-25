@@ -1,7 +1,7 @@
 {
     "name":  "FARES STORE",
     "schemaVersion":  1,
-    "catalogRevision":  "2026-12-25-0140",
+    "catalogRevision":  "2026-12-25-0141",
     "phone":  {
                   "versionName":  "4.3",
                   "versionCode":  33,
@@ -90,6 +90,34 @@
 
                    ],
     "news":  [
+                 {
+                     "id":  "n261225014113",
+                     "title":  {
+                                   "fr":  "ادخل دير تحديث ياسين TV",
+                                   "ar":  "ادخل دير تحديث ياسين TV"
+                               },
+                     "text":  {
+                                  "fr":  "",
+                                  "ar":  ""
+                              },
+                     "btn":  {
+                                 "fr":  "WhatsApp",
+                                 "ar":  "واتساب"
+                             },
+                     "action":  "wa",
+                     "from":  "2026-12-25",
+                     "to":  "2026-12-28",
+                     "target":  {
+                                    "wil":  [
+
+                                            ],
+                                    "years":  [
+
+                                              ]
+                                },
+                     "car":  false,
+                     "notify":  true
+                 },
                  {
                      "id":  "n261225014033",
                      "title":  {
