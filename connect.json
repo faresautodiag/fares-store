@@ -1,7 +1,7 @@
 {
     "name":  "FARES STORE",
     "schemaVersion":  1,
-    "catalogRevision":  "2026-12-25-0101",
+    "catalogRevision":  "2026-12-25-0103",
     "phone":  {
                   "versionName":  "4.3",
                   "versionCode":  33,
@@ -90,6 +90,34 @@
 
                    ],
     "news":  [
+                 {
+                     "id":  "n261225010352",
+                     "title":  {
+                                   "fr":  "يتمنى لكم فريق فارس اوطو دياق رمضان مبارك",
+                                   "ar":  "يتمنى لكم فريق فارس اوطو دياق رمضان مبارك"
+                               },
+                     "text":  {
+                                  "fr":  "صح رمضانكم الشبيبة",
+                                  "ar":  "صح رمضانكم الشبيبة"
+                              },
+                     "btn":  {
+                                 "fr":  "WhatsApp",
+                                 "ar":  "واتساب"
+                             },
+                     "action":  "wa",
+                     "from":  "2026-12-25",
+                     "to":  "2026-12-28",
+                     "target":  {
+                                    "wil":  [
+
+                                            ],
+                                    "years":  [
+
+                                              ]
+                                },
+                     "car":  false,
+                     "notify":  true
+                 },
                  {
                      "id":  "n261225010122",
                      "title":  {
