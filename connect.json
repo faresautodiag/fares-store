@@ -1,7 +1,7 @@
 {
     "name":  "FARES STORE",
     "schemaVersion":  1,
-    "catalogRevision":  "2026-12-25-0141",
+    "catalogRevision":  "2026-12-25-0227",
     "phone":  {
                   "versionName":  "4.3",
                   "versionCode":  33,
@@ -46,7 +46,7 @@
                      "versionName":  "3.6.1",
                      "versionCode":  3610,
                      "description":  "",
-                     "apkUrl":  "https://faresautodiag.github.io/fares-store/apks/quran-3610.apk",
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-quran-labs-androidquran-3610.apk",
                      "sha256":  "bd12cfff2b0dbd2713c373b304f279e93e17b5ff951bda3abe09cf5b57342935",
                      "sizeBytes":  7676700,
                      "minAndroid":  23,
@@ -84,180 +84,340 @@
                      "sha256":  "848e496d357526a801cddf8370e63923cd5c1facdc7e1fe9091490774f8ceaee",
                      "sizeBytes":  8397511,
                      "icon":  "https://faresautodiag.github.io/fares-store/icons/com-dmkcv-sunray.png?v=127"
+                 },
+                 {
+                     "id":  "com-shihab-diplay",
+                     "name":  "DiPlay",
+                     "packageName":  "com.shihab.diplay",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "0.2.23",
+                     "versionCode":  42,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-shihab-diplay-42.apk",
+                     "sha256":  "689a9183f13b02399780069f7268361594e2964cc28709ce958d45ea97e3baed",
+                     "sizeBytes":  20310390,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-shihab-diplay.png?v=42"
+                 },
+                 {
+                     "id":  "com-andrerinas-headunitrevived",
+                     "name":  "DiAuto",
+                     "packageName":  "com.andrerinas.headunitrevived",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "0.3.13",
+                     "versionCode":  113,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-andrerinas-headunitrevived-113.apk",
+                     "sha256":  "1dfb0ca132ab4e491a80d84e8bf0e9be7fdb707354d39fbcae82b7a7649a2bf8",
+                     "sizeBytes":  11396181
+                 },
+                 {
+                     "id":  "gb-xxy-hr",
+                     "name":  "Android Auto",
+                     "packageName":  "gb.xxy.hr",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "Headunit Reloaded V7.2.3",
+                     "versionCode":  723,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/gb-xxy-hr-723.apk",
+                     "sha256":  "9d41863eeed05f48b9ebae25cd3dc48e257665054ede2e7a7ea72891a3b9cbc0",
+                     "sizeBytes":  9211558
+                 },
+                 {
+                     "id":  "app-revanced-android-gms",
+                     "name":  "microG Services",
+                     "packageName":  "app.revanced.android.gms",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "0.3.13.2.250932",
+                     "versionCode":  250932004,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/app-revanced-android-gms-250932004.apk",
+                     "sha256":  "62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65",
+                     "sizeBytes":  105561934
+                 },
+                 {
+                     "id":  "fr-coolray-button",
+                     "name":  "Bouton Coolray",
+                     "packageName":  "fr.coolray.button",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "0.15-test",
+                     "versionCode":  15,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/fr-coolray-button-15.apk",
+                     "sha256":  "d4ddc5ab13976d865acaf2b39f2453b7ed5cc363974ea5f142219431431b714e",
+                     "sizeBytes":  1770345
+                 },
+                 {
+                     "id":  "com-bilang042-aureseyes",
+                     "name":  "Aures Eyes",
+                     "packageName":  "com.bilang042.aureseyes",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "1.2",
+                     "versionCode":  3,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-bilang042-aureseyes-3.apk",
+                     "sha256":  "8f2ed77220e67046f51dd1e3b9b33ed6e36f8e57a1b94bc490233779bbaaa7e0",
+                     "sizeBytes":  13585863
+                 },
+                 {
+                     "id":  "fr-coolray-coolstore",
+                     "name":  "CoolStore",
+                     "packageName":  "fr.coolray.coolstore",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "2.1.0",
+                     "versionCode":  12,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/fr-coolray-coolstore-12.apk",
+                     "sha256":  "6b6b638734be4d6a7930c7245a2434f72c0a36a654398a3b5053237f6ca909f4",
+                     "sizeBytes":  788836,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/fr-coolray-coolstore.png?v=12"
+                 },
+                 {
+                     "id":  "com-sneig-livedrama",
+                     "name":  "Drama Live",
+                     "packageName":  "com.sneig.livedrama",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "13.0.3",
+                     "versionCode":  187,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-sneig-livedrama-187.apk",
+                     "sha256":  "a3ab61b5aaa6adf028358db75415158484500eee9ea36461d0605368e8f78d55",
+                     "sizeBytes":  30524011,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-sneig-livedrama.png?v=187"
+                 },
+                 {
+                     "id":  "com-alphainventor-filemanager",
+                     "name":  "File Manager +",
+                     "packageName":  "com.alphainventor.filemanager",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "3.6.3",
+                     "versionCode":  2103063,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-alphainventor-filemanager-2103063.apk",
+                     "sha256":  "3b5ab6c5a9467988ae7377934aeeae4df8d9d82fdee2c8f13d5d22ac8f0e2b28",
+                     "sizeBytes":  9844718,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-alphainventor-filemanager.png?v=2103063"
+                 },
+                 {
+                     "id":  "com-google-android-inputmethod-latin",
+                     "name":  "Gboard",
+                     "packageName":  "com.google.android.inputmethod.latin",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "10.5.03.367007960-beta-armeabi-v7a",
+                     "versionCode":  54412449,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-google-android-inputmethod-latin-54412449.apk",
+                     "sha256":  "dffdae627339d5fe2476b90775185deb3c7520cb7f2636720ff951322baf17a9",
+                     "sizeBytes":  56300536,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-google-android-inputmethod-latin.png?v=54412449"
+                 },
+                 {
+                     "id":  "com-android-chrome",
+                     "name":  "Chrome",
+                     "packageName":  "com.android.chrome",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "138.0.7204.179",
+                     "versionCode":  720417920,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-android-chrome-720417920.apk",
+                     "sha256":  "3d9414001b3e2555831cd014df2c9ae5a6eab10190c4cffce7ecaad3c0f53f23",
+                     "sizeBytes":  160143409
+                 },
+                 {
+                     "id":  "com-google-android-apps-maps",
+                     "name":  "Maps",
+                     "packageName":  "com.google.android.apps.maps",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "11.1.3",
+                     "versionCode":  1066214896,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-google-android-apps-maps-1066214896.apk",
+                     "sha256":  "fa1734e97015ee186d69faec80ca0925204f3547d5177960c0f9444b52917148",
+                     "sizeBytes":  99941249
+                 },
+                 {
+                     "id":  "com-android-settings",
+                     "name":  "Settings",
+                     "packageName":  "com.android.settings",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "9",
+                     "versionCode":  28,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-android-settings-28.apk",
+                     "sha256":  "9062e48a2959b59098f4ef2ec9ce42aa9788d659c66458c1efb1ebe652b2e17c",
+                     "sizeBytes":  38281024,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-android-settings.png?v=28"
+                 },
+                 {
+                     "id":  "com-androidapp-settings",
+                     "name":  "Settings",
+                     "packageName":  "com.androidapp.settings",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "1.4",
+                     "versionCode":  7,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-androidapp-settings-7.apk",
+                     "sha256":  "942cad585129e9b0d40eb92001930d891decadf70140968be65b8ba0446b6a4d",
+                     "sizeBytes":  6769314,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-androidapp-settings.png?v=7"
+                 },
+                 {
+                     "id":  "com-zhiliaoapp-musically-go",
+                     "name":  "TikTok Lite",
+                     "packageName":  "com.zhiliaoapp.musically.go",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "43.1.3",
+                     "versionCode":  430103,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-zhiliaoapp-musically-go-430103.apk",
+                     "sha256":  "cb6ed16a6b3a5ed652307384f7b1e27df5137b5024ce40ccf2c6b5d8d93b44df",
+                     "sizeBytes":  74112776
+                 },
+                 {
+                     "id":  "com-goodev-volume-booster",
+                     "name":  "Volume Booster GOODEV",
+                     "packageName":  "com.goodev.volume.booster",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "8.1",
+                     "versionCode":  81,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-goodev-volume-booster-81.apk",
+                     "sha256":  "742d766ff84918a48fb5a0e1cd0adcfc0b3283d6f5285835ee262e81a70926f7",
+                     "sizeBytes":  23322654,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-goodev-volume-booster.png?v=81"
+                 },
+                 {
+                     "id":  "com-ilv-vradio",
+                     "name":  "VRadio",
+                     "packageName":  "com.ilv.vradio",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "2.8.10",
+                     "versionCode":  90208010,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-ilv-vradio-90208010.apk",
+                     "sha256":  "bd367a7e7989ac5362ddfa13276fceb98496059e2fc2892cce2cb87ad5da730d",
+                     "sizeBytes":  17655187,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/com-ilv-vradio.png?v=90208010"
+                 },
+                 {
+                     "id":  "ver3-ycntivi-off",
+                     "name":  "Yacine TV",
+                     "packageName":  "ver3.ycntivi.off",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "3.1",
+                     "versionCode":  4,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/ver3-ycntivi-off-4.apk",
+                     "sha256":  "0cbc222443477b45edbfd4d15033868d910d3758cae38c22204771677ec2de1b",
+                     "sizeBytes":  8802898,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/ver3-ycntivi-off.png?v=4"
+                 },
+                 {
+                     "id":  "app-revanced-android-youtube",
+                     "name":  "YouTube",
+                     "packageName":  "app.revanced.android.youtube",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "20.14.43",
+                     "versionCode":  2147483647,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/app-revanced-android-youtube-2147483647.apk",
+                     "sha256":  "5f5e22e628b152e0c0bdb0ace52cf4a497f63c3887cadb5c412b8f43bb13b59f",
+                     "sizeBytes":  79780620,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/app-revanced-android-youtube.png?v=2147483647"
+                 },
+                 {
+                     "id":  "youtube-lite-anikinc",
+                     "name":  "YouTube Lite",
+                     "packageName":  "youtube.lite.anikinc",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "9.8",
+                     "versionCode":  3,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/youtube-lite-anikinc-3.apk",
+                     "sha256":  "85d03243e806f2fed4ef706039284439f813ba2368a62596fec74674121b5992",
+                     "sizeBytes":  29977384,
+                     "icon":  "https://faresautodiag.github.io/fares-store/icons/youtube-lite-anikinc.png?v=3"
+                 },
+                 {
+                     "id":  "com-ytv-pronew",
+                     "name":  "YTV PRO",
+                     "packageName":  "com.ytv.pronew",
+                     "description":  "",
+                     "descriptionAr":  "",
+                     "category":  "Auto",
+                     "featured":  false,
+                     "minAndroid":  23,
+                     "versionName":  "16.0",
+                     "versionCode":  19,
+                     "apkUrl":  "https://github.com/faresautodiag/fares-store/releases/download/apps/com-ytv-pronew-19.apk",
+                     "sha256":  "7ae328fddeb8de646666ef6e379cd020483d76624d1c4516f25a5d61eb287be8",
+                     "sizeBytes":  12921724
                  }
              ],
     "wallpapers":  [
 
                    ],
     "news":  [
-                 {
-                     "id":  "n261225014113",
-                     "title":  {
-                                   "fr":  "ادخل دير تحديث ياسين TV",
-                                   "ar":  "ادخل دير تحديث ياسين TV"
-                               },
-                     "text":  {
-                                  "fr":  "",
-                                  "ar":  ""
-                              },
-                     "btn":  {
-                                 "fr":  "WhatsApp",
-                                 "ar":  "واتساب"
-                             },
-                     "action":  "wa",
-                     "from":  "2026-12-25",
-                     "to":  "2026-12-28",
-                     "target":  {
-                                    "wil":  [
 
-                                            ],
-                                    "years":  [
-
-                                              ]
-                                },
-                     "car":  false,
-                     "notify":  true
-                 },
-                 {
-                     "id":  "n261225014033",
-                     "title":  {
-                                   "fr":  "واش خويا يوسف لاباس",
-                                   "ar":  "واش خويا يوسف لاباس"
-                               },
-                     "text":  {
-                                  "fr":  "",
-                                  "ar":  ""
-                              },
-                     "btn":  {
-                                 "fr":  "WhatsApp",
-                                 "ar":  "واتساب"
-                             },
-                     "action":  "wa",
-                     "from":  "2026-12-25",
-                     "to":  "2026-12-28",
-                     "target":  {
-                                    "wil":  [
-
-                                            ],
-                                    "years":  [
-
-                                              ]
-                                },
-                     "car":  false,
-                     "notify":  true
-                 },
-                 {
-                     "id":  "n261225010352",
-                     "title":  {
-                                   "fr":  "يتمنى لكم فريق فارس اوطو دياق رمضان مبارك",
-                                   "ar":  "يتمنى لكم فريق فارس اوطو دياق رمضان مبارك"
-                               },
-                     "text":  {
-                                  "fr":  "صح رمضانكم الشبيبة",
-                                  "ar":  "صح رمضانكم الشبيبة"
-                              },
-                     "btn":  {
-                                 "fr":  "WhatsApp",
-                                 "ar":  "واتساب"
-                             },
-                     "action":  "wa",
-                     "from":  "2026-12-25",
-                     "to":  "2026-12-28",
-                     "target":  {
-                                    "wil":  [
-
-                                            ],
-                                    "years":  [
-
-                                              ]
-                                },
-                     "car":  false,
-                     "notify":  true
-                 },
-                 {
-                     "id":  "n261225010122",
-                     "title":  {
-                                   "fr":  "kadiii test",
-                                   "ar":  "kadiii test"
-                               },
-                     "text":  {
-                                  "fr":  "",
-                                  "ar":  ""
-                              },
-                     "btn":  {
-                                 "fr":  "WhatsApp",
-                                 "ar":  "واتساب"
-                             },
-                     "action":  "wa",
-                     "from":  "2026-12-25",
-                     "to":  "2026-12-28",
-                     "target":  {
-                                    "wil":  [
-
-                                            ],
-                                    "years":  [
-
-                                              ]
-                                },
-                     "car":  false,
-                     "notify":  true
-                 },
-                 {
-                     "id":  "n261225004510",
-                     "title":  {
-                                   "fr":  "Kadiii testt",
-                                   "ar":  "Kadiii testt"
-                               },
-                     "text":  {
-                                  "fr":  "",
-                                  "ar":  ""
-                              },
-                     "btn":  {
-                                 "fr":  "WhatsApp",
-                                 "ar":  "واتساب"
-                             },
-                     "action":  "wa",
-                     "from":  "2026-12-25",
-                     "to":  "2026-12-28",
-                     "target":  {
-                                    "wil":  [
-
-                                            ],
-                                    "years":  [
-
-                                              ]
-                                },
-                     "car":  true,
-                     "notify":  true
-                 },
-                 {
-                     "id":  "n261225003302",
-                     "title":  {
-                                   "fr":  "عيدكم مبارك",
-                                   "ar":  "عيدكم مبارك"
-                               },
-                     "text":  {
-                                  "fr":  "صح عيدكم",
-                                  "ar":  "صح عيدكم"
-                              },
-                     "btn":  {
-                                 "fr":  "WhatsApp",
-                                 "ar":  "واتساب"
-                             },
-                     "action":  "wa",
-                     "from":  "2026-12-25",
-                     "to":  "2026-12-28",
-                     "target":  {
-                                    "wil":  [
-
-                                            ],
-                                    "years":  [
-
-                                              ]
-                                },
-                     "car":  true,
-                     "notify":  true
-                 }
              ],
     "contact":  {
                     "whatsapp":  "213558164433",
