@@ -1,7 +1,7 @@
 {
     "name":  "FARES STORE",
     "schemaVersion":  1,
-    "catalogRevision":  "2026-12-25-0227",
+    "catalogRevision":  "2026-12-25-2020",
     "phone":  {
                   "versionName":  "4.3",
                   "versionCode":  33,
@@ -417,7 +417,34 @@
 
                    ],
     "news":  [
+                 {
+                     "id":  "n261225202004",
+                     "title":  {
+                                   "fr":  "واش راك يوسف صافا",
+                                   "ar":  "واش راك يوسف صافا"
+                               },
+                     "text":  {
+                                  "fr":  "",
+                                  "ar":  ""
+                              },
+                     "btn":  {
+                                 "fr":  "WhatsApp",
+                                 "ar":  "واتساب"
+                             },
+                     "action":  "wa",
+                     "from":  "2026-12-25",
+                     "to":  "2026-12-28",
+                     "target":  {
+                                    "wil":  [
 
+                                            ],
+                                    "years":  [
+
+                                              ]
+                                },
+                     "car":  false,
+                     "notify":  true
+                 }
              ],
     "contact":  {
                     "whatsapp":  "213558164433",
